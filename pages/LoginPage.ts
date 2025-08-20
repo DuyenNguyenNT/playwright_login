@@ -16,7 +16,7 @@ export class LoginPage {
     this.loginButton = page.locator('button[type="submit"]');
     this.errorMessage = page.locator('//p[contains(@class,"oxd-alert-content-text")]');
     this.errorMessageUser = page.locator('//input[@name="username"]/parent::div/following-sibling::span[contains(@class,"oxd-input-field-error-message")]');
-    this.errorMessagePass = page.locator('//input[@name="username"]/following::span[contains(@class,"oxd-input-field-error-message")]');
+    this.errorMessagePass = page.locator('//input[@name="password"]/following::span[contains(@class,"oxd-input-field-error-message")]');
   }
 
   async goto() {
