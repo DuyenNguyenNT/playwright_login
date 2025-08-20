@@ -1,0 +1,57 @@
+{
+    "success": [
+    {
+        "testScenario": "Login Success",
+        "userName": "Admin",
+        "password": "admin123"
+    }
+],
+    "failure": [
+        {
+            "testScenario": "Login Failure: wrong username",
+            "userName": "wrongUser",
+            "password": "admin1234",
+            "expectedError": "Invalid credentials"
+        },
+        {
+            "testScenario": "Login Failure: wrong password",
+            "userName": "Admin",
+            "password": "wrongPass",
+            "expectedError": "Invalid credentials"
+        },
+        {
+            "testScenario": "Login Failure: invalid credentials",
+            "userName": "wrongUser",
+            "password": "wrongPass",
+            "expectedError": "Invalid credentials"
+        }
+    ],
+     "failure_required": [    
+
+        {
+            "testScenario": "Login Failure: missing password",
+            "userName": "Admin",
+            "missingField": "password",
+            "password": "",
+            "expectedError": "Required"
+            
+        },
+         {
+            "testScenario": "Login Failure: missing username",
+            "userName": "",
+            "missingField": "username",
+            "password": "admin123",
+            "expectedError": "Required"
+            
+        },
+         {
+            "testScenario": "Login Failure: missing user and password",
+            "userName": "",
+            "missingField": "userpw",
+            "password": "",
+            "expectedError": "Required"
+            
+        }
+
+]
+}
